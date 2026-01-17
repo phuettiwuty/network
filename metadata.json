@@ -1,0 +1,7 @@
+{
+  "name": "Network",
+  "description": "ข้อสอบ",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
